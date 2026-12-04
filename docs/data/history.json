@@ -3508,5 +3508,116 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "generated": "2026-12-04T00:41:59",
+    "meetings_scanned": 3,
+    "relevant_items": 17,
+    "flagged": [
+      {
+        "body": "Land Use and Transportation Committee",
+        "date": "2026-12-07",
+        "items": [
+          {
+            "file": "260976",
+            "title": "Hearing - Underutilized Public Properties",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8201443&GUID=907DB0C9-6BA2-48D2-B3BD-14B7B068E4E4&Options=&Search="
+          },
+          {
+            "file": "261261",
+            "title": "Planning Code - Interim Housing at 610 Fillmore Street",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8326657&GUID=E29FD43A-5F8B-49EA-AB8A-E3F7BB2DF58E&Options=&Search="
+          }
+        ]
+      },
+      {
+        "body": "Rules Committee",
+        "date": "2026-12-07",
+        "items": [
+          {
+            "file": "261239",
+            "title": "Health Code - Private Right of Action for Tourist Hotel Violations of Healthy Buildings Ordinance",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8313957&GUID=35374031-390D-45A7-BF63-5C058C3FABD7&Options=&Search="
+          }
+        ]
+      },
+      {
+        "body": "Board of Supervisors",
+        "date": "2026-12-08",
+        "items": [
+          {
+            "file": "261210",
+            "title": "Grant Agreement - Larkin Street Youth Services - Bridge Transitional Housing - Not to Exceed $15,206,400",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8311705&GUID=A613EE89-2C7C-4A84-833D-82A9B034C403&Options=&Search="
+          },
+          {
+            "file": "261267",
+            "title": "Increase Accept and Expend Authority - Retroactive - California Department of Housing and Community Development - Swords to Plowshares - Homekey+ Program - 1035",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8326663&GUID=10F13A9A-5CE8-419E-AAD7-3E271B9505E0&Options=&Search="
+          },
+          {
+            "file": "261211",
+            "title": "Grant Agreement Amendment - Brilliant Corners - Flexible Housing Subsidy Pool - Not to Exceed $28,831,105",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8311706&GUID=1F69B98C-FC8A-4010-9C8E-1660704D6174&Options=&Search="
+          },
+          {
+            "file": "261154",
+            "title": "Behested Payment Waiver - Temporary Shelter and Homeless Services",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8298238&GUID=8D449869-E03C-4E3C-87AA-6C026FF31834&Options=&Search="
+          },
+          {
+            "file": "261117",
+            "title": "Agreement Amendment - Westside Community Mental Health Center Inc. - Outpatient Mental Health Services - Not to Exceed $17,525,883",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8284663&GUID=7FFE87D6-9B62-451F-B25F-66DDC4511CD1&Options=&Search="
+          },
+          {
+            "file": "261121",
+            "title": "Agreement Amendment - The Regents of the University of California - Opiate Treatment Outpatient Program Services - Not to Exceed $43,781,617",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8284742&GUID=BEDE93BB-0823-42A3-952E-2FA0312C3862&Options=&Search="
+          },
+          {
+            "file": "261122",
+            "title": "Agreement Amendment - Health Right 360 - Check Writing Services - Not to Exceed $137,243,348",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8284964&GUID=EBA47F1A-0D73-4ADF-A0C4-A20B67CEF616&Options=&Search="
+          },
+          {
+            "file": "261216",
+            "title": "Accept and Expend In-Kind Gift - Retroactive - Ripple Labs, Inc. - Office Space - $5,517,786",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8311711&GUID=6C42333B-D045-4BFB-95F3-480C1EE692BA&Options=&Search="
+          },
+          {
+            "file": "261263",
+            "title": "Accept and Expend Gift - San Francisco Downtown Development Corporation - Lateral Officer Signing Bonuses - $2,000,000",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8326659&GUID=88EA2D18-F0F3-4140-B86E-25224D5A856B&Options=&Search="
+          },
+          {
+            "file": "261264",
+            "title": "Accept and Expend In-Kind Gift - Retroactive - San Francisco Downtown Development Corporation - Lateral Officer Recruitment Pilot Program - Digital Marketing an",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8326660&GUID=A91ECD8D-4AC1-4E44-860D-CE6ABBB90DE9&Options=&Search="
+          },
+          {
+            "file": "261262",
+            "title": "Multifamily Securities Program Manual - Mayor\u2019s Office of Housing and Community Development - California Debt Limit Allocation Committee Bond Issuance and Post-",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8326658&GUID=12B54756-AE5E-44FD-AE78-1C7491DA9647&Options=&Search="
+          },
+          {
+            "file": "261239",
+            "title": "Health Code - Private Right of Action for Tourist Hotel Violations of Healthy Buildings Ordinance",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8313957&GUID=35374031-390D-45A7-BF63-5C058C3FABD7&Options=&Search="
+          },
+          {
+            "file": "261101",
+            "title": "Administrative Code - Sober Spaces Program and Fund",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8283726&GUID=C2CD6D5E-16CF-4837-91FA-A12E3C415A64&Options=&Search="
+          },
+          {
+            "file": "261217",
+            "title": "Real Property Sublease Amendment - Ripple Labs Inc. - 315 Montgomery Street, 8th Floor - $0 Annual Base Rent",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8311712&GUID=07FCE663-77F4-4344-87E9-B5F8AB0AB64F&Options=&Search="
+          }
+        ]
+      }
+    ]
   }
 ]
