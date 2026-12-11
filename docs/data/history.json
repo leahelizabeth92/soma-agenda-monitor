@@ -3619,5 +3619,39 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "generated": "2026-12-10T23:24:28",
+    "meetings_scanned": 1,
+    "relevant_items": 4,
+    "flagged": [
+      {
+        "body": "Public Safety and Neighborhood Services Committee",
+        "date": "2026-12-10",
+        "items": [
+          {
+            "file": "261132",
+            "title": "Liquor License Issuance - 34 7th Street - Roar Shack",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8294669&GUID=B0FF51C2-A1C1-4AF7-8516-812AA96CC59C&Options=&Search="
+          },
+          {
+            "file": "261067",
+            "title": "Hearing - Treatment on Demand FY2024-2025 Annual Report",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8238567&GUID=BA491EDE-434A-4675-B231-B25556202861&Options=&Search="
+          },
+          {
+            "file": "261271",
+            "title": "Hearing - Behavioral Health Bed Capacity and Services",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8326667&GUID=42570927-607A-4102-B19A-960C0E99E8FC&Options=&Search="
+          },
+          {
+            "file": "261171",
+            "title": "Health Code - Animal Shelter Holding Periods and Dog Sterilization, Pit Bull Sterilization, and Dog Breeding",
+            "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=8304812&GUID=9FE2A8BC-53C4-42A2-9105-2758EE3D705E&Options=&Search="
+          }
+        ]
+      }
+    ]
   }
 ]
